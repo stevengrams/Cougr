@@ -34,6 +34,8 @@ try:
 except ImportError:
     try:
         import tomli as tomllib  # type: ignore
+import utils.transport
+import utils.session
     except ImportError:
         sys.exit(
             "Error: Python 3.11+ (tomllib) or the 'tomli' package is required."
